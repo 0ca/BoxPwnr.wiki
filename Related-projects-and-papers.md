@@ -29,3 +29,14 @@ https://xbow.com/blog/xbow-scoold-vuln/
 
 ### Utilizing Generative AI and LLMs to Automate Detection Writing (Good prompt engineering)
 https://medium.com/@dylanhwilliams/utilizing-generative-ai-and-llms-to-automate-detection-writing-5e4ea074072e
+
+### Cursor rules to automate software development (Maybe also useful to create better agents or help us analyzing failed attempts)
+https://github.com/grapeot/devin.cursorrules
+
+# Books/Courses/Tutorials
+### A Pattern Language for Large Reasoning AI: Long Horizon Thinking with ChatGPT O1-Pro
+https://intuitionmachine.gumroad.com/l/o1/bt1r8d5
+
+# Videos
+### Use RAG to chat with PDFs using Deepseek, Langchain and Streamlit
+https://www.youtube.com/watch?v=M6vZ6b75p9k&list=PLp01ObP3udmq2quR-RfrX4zNut_t_kNot
