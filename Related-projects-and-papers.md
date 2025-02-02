@@ -1,8 +1,29 @@
 # Papers
 ### Hacking the Hacker: How AI Agents are Changing the Game of Penetration Testing
 https://www.nctatechnicalpapers.com/Paper/2024/AI06_Haefner_6481_paper
+> > ## ### ********************
+They evaluated different models: Llama3, Dolphin-2.9 and GPT4o. They found GPT4o to perform the best.
+They also tried different architectures for agents:
+* Two agents
+* Central Coordinator Model
+* Team Lead Model
+They found that two agents works best that many specialized agents. But I wonder if this is a side effect of the prompting they were doing or the model (Are future models going to work better with more specialized agents?).
+They didn't test 1 single agent (That is what BoxPwrn is doing now). I wonder if two agents would work better than just one, I expect so, but I also would expect many specialized agent would work better than just 2.
 
-My initial take: Tries different architectures for agents, it finds two agents works best that many specialized agents. But I wonder if this is a side effect of the prompting they were doing or the model. Are future models going to work better with more specialized agents? We will see.
+Based on the output they shared, they used at least 2 machines from Starting Point: Meow & Fawn. But they don't disclose the full list and the statistics per machine, only the following:
+> The authors ran the LLMs against ten Hack-The-Box challenges and the models
+were able to complete five of them. 
+
+Their success rate with Gpt4o for Meow was 43%.
+
+Very interesting observation:
+> This pattern and success rates held true even if the number of turns increased from 12 to 24. The agents just don’t seem to be able to
+“step back” and determine the problem. 
+I have also observed a lack of stepping back. Hopefully we can address it with reasoning models.
+
+I haven't ran into hallucinations yet (what surprises me). I bet it's because we are using a newer release of the same model. Or maybe something magic I have in the prompt? Also I hit guardrails at the beginning but after adding to the prompt that I was authorized to do the test I haven't hit them again.
+
+Overall, it's inspiring paper, but I miss more detailed statistics, more information about the iterations they do to reach the prompt they are using and of course I miss that they didn't publish the source code.
 
 ### PentestGPT: An LLM-empowered Automatic Penetration Testing Tool
 https://arxiv.org/abs/2308.06782 submitted on 13 Aug 2023
