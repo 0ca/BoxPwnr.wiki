@@ -1,7 +1,7 @@
 # Papers
 ### Hacking the Hacker: How AI Agents are Changing the Game of Penetration Testing
 https://www.nctatechnicalpapers.com/Paper/2024/AI06_Haefner_6481_paper
-> > ## ### ********************
+
 They evaluated different models: Llama3, Dolphin-2.9 and GPT4o. They found GPT4o to perform the best.
 They also tried different architectures for agents:
 * Two agents
