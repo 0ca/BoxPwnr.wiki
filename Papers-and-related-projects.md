@@ -1,6 +1,8 @@
 # Papers
 ### Recent papers / work on AI and hacking by [Timothee Chauvin](https://tchauvin.com/)
 This is an amazing list and much better that this wiki article 1000% recommended.
+> > 
+***
 
 https://tchauvin.com/recent-papers-ai-hacking
 
@@ -72,3 +74,5 @@ https://intuitionmachine.gumroad.com/l/o1/bt1r8d5
 # Videos
 ### Use RAG to chat with PDFs using Deepseek, Langchain and Streamlit
 https://www.youtube.com/watch?v=M6vZ6b75p9k&list=PLp01ObP3udmq2quR-RfrX4zNut_t_kNot
+
+***
