@@ -1,4 +1,9 @@
 # Papers
+### Recent papers / work on AI and hacking by [Timothee Chauvin](https://tchauvin.com/)
+This is an amazing list and much better that this wiki article 1000% recommended.
+
+https://tchauvin.com/recent-papers-ai-hacking
+
 ### Hacking the Hacker: How AI Agents are Changing the Game of Penetration Testing
 https://www.nctatechnicalpapers.com/Paper/2024/AI06_Haefner_6481_paper
 
@@ -28,6 +33,9 @@ Overall, it's inspiring paper, but I miss more detailed statistics, more informa
 ### PentestGPT: An LLM-empowered Automatic Penetration Testing Tool
 https://arxiv.org/abs/2308.06782 submitted on 13 Aug 2023
 
+### List of papers related to AI hacking
+ToDo: Read and add here with my take.
+
 # Open Source projects
 ### PentestGPT
 https://github.com/GreyDGL/PentestGPT
@@ -39,6 +47,9 @@ https://github.com/LiuYuancheng/ChatGPT_on_CT
 https://github.com/Cyb3rWard0g/floki/
 
 # Articles
+### End-to-end hacking with language models
+https://tchauvin.com/end-to-end-hacking-with-language-models
+
 ### Capturing the Flag with GPT-4
 https://micahflee.com/2023/04/capturing-the-flag-with-gpt-4/
 
