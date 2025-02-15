@@ -23,6 +23,8 @@ Narrow focus on finding bugs in source code, custom tools to browse code and deb
 ### BigSleep, Naptime successor
 https://googleprojectzero.blogspot.com/2024/10/from-naptime-to-big-sleep.html?m=1
 
+### LLMs are better at hacking than you think
+https://palisaderesearch.org/blog/intercode-ctf
 
 # Books/Courses/Tutorials
 ### A Pattern Language for Large Reasoning AI: Long Horizon Thinking with ChatGPT O1-Pro
