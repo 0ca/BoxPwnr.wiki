@@ -1,5 +1,5 @@
 ## Welcome to the BoxPwnr wiki!
 
-Under construction...
+This is the home of the BoxPwnr wiki.
 
-In the meanwhile checkout [Related projects and papers](https://github.com/0ca/BoxPwnr/wiki/Related-projects-and-papers)
+So far all the usage information is in the README of the project. I'm using the wiki to document related projects, papers and ideas.
