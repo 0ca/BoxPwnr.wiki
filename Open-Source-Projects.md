@@ -1,6 +1,9 @@
 PentestGPT
 https://github.com/GreyDGL/PentestGPT
 
+Baby Naptime
+https://github.com/faizann24/baby-naptime
+
 ChatGPT_on_CTF
 https://github.com/LiuYuancheng/ChatGPT_on_CT
 
