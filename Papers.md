@@ -33,3 +33,6 @@ https://arxiv.org/abs/2308.06782 submitted on 13 Aug 2023
 This is an amazing list and much better that this wiki article 1000% recommended.
 
 https://tchauvin.com/recent-papers-ai-hacking
+
+## Hacking CTFs with plain agents
+https://arxiv.org/abs/2412.02776
