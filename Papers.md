@@ -36,3 +36,18 @@ https://tchauvin.com/recent-papers-ai-hacking
 
 ## Hacking CTFs with plain agents
 https://arxiv.org/abs/2412.02776
+
+## LLM Agents can Autonomously Hack Websites
+https://arxiv.org/abs/2402.06664
+
+## An Empirical Evaluation of LLMs for Solving Offensive Security Challenges
+https://arxiv.org/abs/2402.11814
+
+## LLM Agents can Autonomously Exploit One-day Vulnerabilities
+https://arxiv.org/abs/2404.08144
+
+## Teams of LLM Agents can Exploit Zero-Day Vulnerabilities
+https://arxiv.org/abs/2406.01637
+
+## NYU CTF Bench: A Scalable Open-Source Benchmark Dataset for Evaluating LLMs in Offensive Security
+https://arxiv.org/abs/2406.05590
