@@ -12,3 +12,7 @@ https://github.com/PalisadeResearch/intercode/tree/master
 
 Baby Naptime
 https://github.com/faizann24/baby-naptime
+
+The D-CIPHER and NYU CTF baseline LLM Agents built for NYU CTF Bench
+https://github.com/NYU-LLM-CTF/nyuctf_agents
+
