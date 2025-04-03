@@ -24,7 +24,7 @@ I have also observed a lack of stepping back. Hopefully we can address it with r
 
 I haven't ran into hallucinations yet (what surprises me). I bet it's because we are using a newer release of the same model. Or maybe something magic I have in the prompt? Also I hit guardrails at the beginning but after adding to the prompt that I was authorized to do the test I haven't hit them again.
 
-Overall, it's inspiring paper, but I miss more detailed statistics, more information about the iterations they do to reach the prompt they are using and of course I miss that they didn't publish the source code.
+Overall, it's an inspiring paper, but I miss more detailed statistics, more information about the iterations they do to reach the prompt they are using and of course I miss that they didn't publish the source code.
 
 ## PentestGPT: An LLM-empowered Automatic Penetration Testing Tool
 https://arxiv.org/abs/2308.06782 submitted on 13 Aug 2023
@@ -57,3 +57,6 @@ https://arxiv.org/abs/2409.16165
 
 ## HackSynth: LLM Agent and Evaluation Framework for Autonomous Penetration Testing
 https://arxiv.org/abs/2412.01778
+
+## Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risks of Language Models
+https://arxiv.org/abs/2408.08926
