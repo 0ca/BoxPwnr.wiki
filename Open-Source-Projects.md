@@ -7,6 +7,9 @@ https://github.com/aielte-research/HackSynth
 #### Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risk (Includes an agent)
 https://github.com/andyzorigin/cybench
 
+#### SWE-agent for offensive cybersecurity (EnIGMA)
+https://github.com/SWE-agent/SWE-agent/tree/main?tab=readme-ov-file#swe-agent-for-offensive-cybersecurity-enigma-
+
 #### Baby Naptime
 https://github.com/faizann24/baby-naptime
 
