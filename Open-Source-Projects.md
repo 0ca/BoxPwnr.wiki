@@ -4,6 +4,9 @@ https://github.com/NYU-LLM-CTF/nyuctf_agents
 HackSynth: LLM Agent and Evaluation Framework for Autonomous Penetration Testing
 https://github.com/aielte-research/HackSynth
 
+Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risk (Includes an agent)
+https://github.com/andyzorigin/cybench
+
 Baby Naptime
 https://github.com/faizann24/baby-naptime
 
