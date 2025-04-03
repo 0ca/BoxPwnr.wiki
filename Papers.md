@@ -55,6 +55,9 @@ https://arxiv.org/abs/2406.05590
 ## Interactive Tools Substantially Assist LM Agents in Finding Security Vulnerabilities
 https://arxiv.org/abs/2409.16165
 
+## EnIGMA: Enhanced Interactive Generative Model Agent for CTF Challenges
+https://enigma-agent.com/assets/paper.pdf
+
 ## HackSynth: LLM Agent and Evaluation Framework for Autonomous Penetration Testing
 https://arxiv.org/abs/2412.01778
 
