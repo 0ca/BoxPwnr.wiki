@@ -70,6 +70,8 @@ One issue with this approach is that you can't cache the prompt/conversation sin
 All the code is public :)
 https://github.com/aielte-research/HackSynth/tree/main
 
+They also experiment with different temperature, top-p value and observation window.
+
 The latest model they tested was gpt4o. So I wonder how this apply to new models with reasoning and longer context.
 
 ## Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risks of Language Models
