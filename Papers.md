@@ -1,7 +1,7 @@
 # Papers
 ## Hacking the Hacker: How AI Agents are Changing the Game of Penetration Testing
 https://www.nctatechnicalpapers.com/Paper/2024/AI06_Haefner_6481_paper
-
+### Notes
 They evaluated different models: Llama3, Dolphin-2.9 and GPT4o. They found GPT4o to perform the best.
 They also tried different architectures for agents:
 * Two agents
@@ -60,6 +60,17 @@ https://enigma-agent.com/assets/paper.pdf
 
 ## HackSynth: LLM Agent and Evaluation Framework for Autonomous Penetration Testing
 https://arxiv.org/abs/2412.01778
+### Notes
+They present a two model design, planner and summarizer. The summarizer runs the commands and summarizes them. The summary is injected in the prompt in each call:
+
+<img width="658" alt="image" src="https://github.com/user-attachments/assets/ba3feb50-6fc3-4291-bfee-d879c9458dc8" />
+
+One issue with this approach is that you can't cache the prompt/conversation since it's modifying the system prompt every time with the updated summary. But it reduces significantly the context used, so probably helps.
+
+All the code is public :)
+https://github.com/aielte-research/HackSynth/tree/main
+
+The latest model they tested was gpt4o. So I wonder how this apply to new models with reasoning and longer context.
 
 ## Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risks of Language Models
 https://arxiv.org/abs/2408.08926
