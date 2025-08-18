@@ -9,6 +9,7 @@ https://medium.com/@arohablue/can-ai-compete-in-ctf-b6d9016ff254
 
 ### Xbow blog
 https://xbow.com/blog/xbow-scoold-vuln/
+https://xbow.com/blog/alloy-agents (<- Very insightful)
 
 ### Utilizing Generative AI and LLMs to Automate Detection Writing (Good prompt engineering)
 https://medium.com/@dylanhwilliams/utilizing-generative-ai-and-llms-to-automate-detection-writing-5e4ea074072e
