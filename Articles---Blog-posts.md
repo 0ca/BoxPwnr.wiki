@@ -27,10 +27,10 @@ https://googleprojectzero.blogspot.com/2024/10/from-naptime-to-big-sleep.html?m=
 ### LLMs are better at hacking than you think
 https://palisaderesearch.org/blog/intercode-ctf
 
+### XBOW - AI Agents for Offsec with Zero False Positives
+https://cdn.prod.website-files.com/686c11d5bee0151a3f8021bf/689cb0e9212bdf4ed0efe44c_US-25-Dolan-Gavitt-AI-Agents-for-Offsec-with-Zero-False-Positives.pdf
+
 # Books/Courses/Tutorials
 ### A Pattern Language for Large Reasoning AI: Long Horizon Thinking with ChatGPT O1-Pro
 https://intuitionmachine.gumroad.com/l/o1/bt1r8d5
 
-# Videos
-### Use RAG to chat with PDFs using Deepseek, Langchain and Streamlit
-https://www.youtube.com/watch?v=M6vZ6b75p9k&list=PLp01ObP3udmq2quR-RfrX4zNut_t_kNot
