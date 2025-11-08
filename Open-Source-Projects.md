@@ -25,8 +25,11 @@ https://github.com/PalisadeResearch/intercode/tree/master
 #### Floki: Agentic Workflows Made Simple
 https://github.com/Cyb3rWard0g/floki/
 
-### CAI, Cybersecurity AI. With handoffs and multiple type of agents.
+###$ CAI, Cybersecurity AI. With handoffs and multiple type of agents.
 https://github.com/aliasrobotics/cai
 
 #### Cyber-AutoAgent with support for XBOW challenges
 https://github.com/westonbrown/Cyber-AutoAgent/tree/main
+
+#### Strix
+https://github.com/usestrix/strix
