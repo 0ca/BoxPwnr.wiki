@@ -33,3 +33,6 @@ https://github.com/westonbrown/Cyber-AutoAgent/tree/main
 
 #### Strix
 https://github.com/usestrix/strix
+
+#### A multi-agent system for autonomous web application security assessment
+https://github.com/arthurgervais/mapta/tree/main
