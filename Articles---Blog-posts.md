@@ -30,6 +30,12 @@ https://palisaderesearch.org/blog/intercode-ctf
 ### XBOW - AI Agents for Offsec with Zero False Positives
 https://cdn.prod.website-files.com/686c11d5bee0151a3f8021bf/689cb0e9212bdf4ed0efe44c_US-25-Dolan-Gavitt-AI-Agents-for-Offsec-with-Zero-False-Positives.pdf
 
+### From Single Agent to Meta-Agent Building the Leading Open Source Autonomous Cyber Agent
+https://medium.com/data-science-collective/from-single-agent-to-meta-agent-building-the-leading-open-source-autonomous-cyber-agent-e1b704f81707
+
+### Building the Leading Open-Source Pentesting Agent: Architecture Lessons from XBOW Benchmark
+https://medium.com/data-science-collective/building-the-leading-open-source-pentesting-agent-architecture-lessons-from-xbow-benchmark-f6874f932ca4
+
 # Books/Courses/Tutorials
 ### A Pattern Language for Large Reasoning AI: Long Horizon Thinking with ChatGPT O1-Pro
 https://intuitionmachine.gumroad.com/l/o1/bt1r8d5
